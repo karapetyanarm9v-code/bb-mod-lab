@@ -1,0 +1,23 @@
+PASS archive parsed
+PASS metadata ID
+PASS metadata version
+PASS archive files counted
+PASS Squirrel script count
+PASS no errors in demo
+PASS duplicate detection
+PASS same file detection
+PASS CRC32 standard vector
+PASS version comparison
+PASS version requirement
+PASS version mismatch
+PASS WASM compiles demo
+PASS WASM catches syntax error and recovers
+PASS WASM executes synthetic fixture
+PASS sample log
+PASS HTML log conversion
+PASS world model fee rounding
+PASS world model insufficient funds
+PASS world model battle restriction
+PASS aid model threshold
+PASS aid model positive case
+PASS all 22 checks (not game integration)

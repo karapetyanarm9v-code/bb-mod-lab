@@ -1,0 +1,1 @@
+[{"id": "mod_example_healthcheck", "title": "Синтетический пример", "zip": "mod_example_healthcheck-1.0.0.zip", "tests": ["test_math"]}]
